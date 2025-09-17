@@ -1,0 +1,13 @@
+sample,group,sex,age
+sample1,control,F,32
+sample2,control,M,45
+sample3,control,F,28
+sample4,control,M,52
+sample5,control,F,37
+sample6,control,M,41
+sample7,case,F,34
+sample8,case,M,49
+sample9,case,F,31
+sample10,case,M,56
+sample11,case,F,39
+sample12,case,M,47
